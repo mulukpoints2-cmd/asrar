@@ -1,0 +1,6 @@
+{
+  "name": "اسرار 2 اعدادي",
+  "description": "قسم أسرار الصف الثاني الإعدادي وكشف الأسرار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
